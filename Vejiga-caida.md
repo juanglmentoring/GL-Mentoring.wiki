@@ -2,4 +2,4 @@ Esto puede ocurrir debido a la debilidad de los músculos y tejidos que sostiene
 
 ![Vejiga Caida](https://urologycure.com/wp-content/uploads/2024/01/hermosa-mujer-joven-dolor-estomago-severo-que-visita-al-medico-recibir-tratamiento-1024x683.webp)
 
-Visita: [https://urologycure.com/sintomas-de-vejiga-caida/](UrologyCure)
+Visita: [UrologyCure](https://urologycure.com/sintomas-de-vejiga-caida/)
