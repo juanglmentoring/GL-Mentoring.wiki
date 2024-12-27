@@ -1,0 +1,5 @@
+La pérdida de un ser querido es uno de los momentos más difíciles que enfrentamos en la vida. En estas situaciones, contar con un cementerio adecuado para despedirlos dignamente es fundamental. A continuación, te contamos qué es, por qué es importante elegir uno de calidad y por qué Campos de Paz es la mejor opción en Medellín.
+
+![Cementerio](https://instagram.fclo8-1.fna.fbcdn.net/v/t51.2885-15/73420533_2544385202319793_5677737350846616604_n.jpg?stp=dst-jpg_e35_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xNDQweDEwODAuc2RyLmYyODg1LmRlZmF1bHRfaW1hZ2UifQ&_nc_ht=instagram.fclo8-1.fna.fbcdn.net&_nc_cat=101&_nc_ohc=BneBq0_k5JcQ7kNvgFSB0d7&_nc_gid=0423ab57475548e795ee03a15239f36d&edm=APoiHPcBAAAA&ccb=7-5&ig_cache_key=MjE2MjA2MjEzMzQzMTQ5NjE2Mw%3D%3D.3-ccb7-5&oh=00_AYA5tnZ20kqUwSPN37TQ6vLNh25ioy4pgq4tca2q8CkfDw&oe=6774884F&_nc_sid=22de04)
+
+Visita: [Campos de Paz](https://camposdepaz.com.co/servicios/cementerio/)
