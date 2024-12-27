@@ -1,0 +1,5 @@
+Cuando atraviesas uno de los momentos más difíciles de tu vida, tener el apoyo de una funeraria que entienda tus necesidades es crucial. En Campos de Paz, nuestra funeraria en Bogotá se ha destacado no solo por su profesionalismo, sino también por su sensibilidad y respeto en momentos tan delicados. A continuación, exploramos la relevancia de las funerarias en la ciudad y qué nos diferencia de la competencia.
+
+![Funeraria en Bogota](https://instagram.fclo8-1.fna.fbcdn.net/v/t51.2885-15/62408222_2244990282202751_6730695859275231963_n.jpg?stp=dst-jpg_e35_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xMDM5eDc3OS5zZHIuZjI4ODUuZGVmYXVsdF9pbWFnZSJ9&_nc_ht=instagram.fclo8-1.fna.fbcdn.net&_nc_cat=111&_nc_ohc=cCfh74aS_YQQ7kNvgEKch39&_nc_gid=1863feb64e8d48acb4f16bbeab4c25fa&edm=APoiHPcBAAAA&ccb=7-5&ig_cache_key=MjA2NzA5MTA0MTM5MTA5NDg3MA%3D%3D.3-ccb7-5&oh=00_AYAE6BzNWSiwMbLE9ZCXEOId5YnHGnoLIzNABvmYchZggQ&oe=677483D6&_nc_sid=22de04)
+
+Visita: [Funeraria en Bogota](https://camposdepaz.com.co/funeraria-en-colombia/en-bogota/)
