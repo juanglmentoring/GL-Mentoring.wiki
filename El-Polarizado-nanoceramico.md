@@ -1,0 +1,5 @@
+El polarizado nanocerámico es una tecnología avanzada de laminado que utiliza partículas microscópicas de cerámica para bloquear el calor y los rayos UV sin afectar la visibilidad. A diferencia de otros tipos de polarizados, este no interfiere con las señales electrónicas, como el GPS o el Bluetooth, y ofrece un acabado premium que combina funcionalidad y estética.
+
+![Polarizado nanoceramico](https://instagram.fclo8-1.fna.fbcdn.net/v/t39.30808-6/366615740_989088128931029_8899583208909066263_n.jpg?stp=dst-jpg_e35_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xMDgxeDEwODEuc2RyLmYzMDgwOC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=instagram.fclo8-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=zVYo5wp1gkoQ7kNvgG9-Blk&_nc_gid=cd8adcb4eb894724b050238f4bf8df45&edm=APoiHPcAAAAA&ccb=7-5&ig_cache_key=MzE2Njc1MzEwOTQzMzQ0NzU0NQ%3D%3D.3-ccb7-5&oh=00_AYB60Lb_Y9mdc_jcLxu2Uk_TUnjCYFlXuXgODn_FzFh3_g&oe=6775CD53&_nc_sid=22de04)
+
+Visita: [Autofilm Polarizados](https://polarizadosboutique.com.co/producto/polarizado-nonoceramico-hibrido-referencia-alcony/)
