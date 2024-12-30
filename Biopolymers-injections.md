@@ -1,0 +1,5 @@
+Silicone is a material that is formulated in a laboratory, consisting of chemicals like silicone, oxygen, carbon and hydrogen. It has been thought that silicone is a safe substance and not toxic. As a result, its use has been popular in cosmetic and surgical implants, like for the breasts and buttocks.
+
+![Biopolymers injections](https://instagram.fclo8-1.fna.fbcdn.net/v/t39.30808-6/471432362_1157758629690005_8060923159029568625_n.jpg?stp=dst-jpg_e35_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xMDgweDEwODAuc2RyLmYzMDgwOC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=instagram.fclo8-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=TPMfruePaNMQ7kNvgE1LQQW&_nc_gid=46110d5e6d2848e88be55cc13c9c4476&edm=AP4sbd4AAAAA&ccb=7-5&ig_cache_key=MzUzMTY0NzYyNjUxNDMyMjU2NQ%3D%3D.3-ccb7-5&oh=00_AYCOs_lVp8khSqw0ylQwuQqpXCF5DrnwUXbMwK1N-x27nQ&oe=6778849C&_nc_sid=7a9f4b)
+
+Visit: [HD Esthetique](https://hdesthetique.com/en/foreign-body-removal/)
