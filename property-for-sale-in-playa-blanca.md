@@ -4,6 +4,6 @@ As you enter the property, you’ll find a spacious double garage that seamlessl
 
 The left wing of the villa is dedicated to the bedrooms. The first is a spacious double room with an en-suite bathroom featuring a bathtub. Next, the luxurious master suite boasts a large walk-in wardrobe and a beautifully designed en-suite bathroom with a walk-in shower. This room also opens onto the pool area through elegant double doors with shutters, offering a seamless indoor-outdoor living experience.
 
-![property for sale Playa Blanca](https://lanzaroteagents.com/properties-for-sale-in-playa-blanca/)
+![property for sale Playa Blanca](https://lanzaroteagents.com/wp-content/uploads/2020/02/Playa-Blanca-Lanzarote-Agents-0005-1170x648.jpg)
 
 Visit: [Lanzarote Agents](https://lanzaroteagents.com/properties-for-sale-in-playa-blanca/)
