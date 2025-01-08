@@ -1,0 +1,5 @@
+Protege tu vehículo de los imprevistos. Con una resistencia y una claridad excepcional, esta película te brinda una capa de protección adicional contra posibles impactos y esquirlas de vidrio. Fabricadas con materiales de alta calidad como el poliéster y el vinilo.
+
+![pelicula de seguridad para carros](https://instagram.fclo9-1.fna.fbcdn.net/v/t51.29350-15/362979617_1624070501451746_3206473301346541485_n.webp?stp=dst-jpg_e35_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xMDgweDEwODAuc2RyLmYyOTM1MC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=instagram.fclo9-1.fna.fbcdn.net&_nc_cat=102&_nc_ohc=mbNSiDK_XQEQ7kNvgFfYbmW&_nc_gid=894b2f64d9db4ebc84b5be8b0fa160c4&edm=APoiHPcBAAAA&ccb=7-5&ig_cache_key=MzE1NjI3ODUwMDU2MTU0OTM1OA%3D%3D.3-ccb7-5&oh=00_AYARQW368ImiSsk98BQHcXB0BePErtNUYiy3SVUpe_HHjQ&oe=67846881&_nc_sid=22de04)
+
+Visita: [Autofilm Polarizados]( https://polarizadosboutique.com.co/producto/polarizado-nanoceramico-y-pelicula-de-seguridad-hd-referencia-unix/)
