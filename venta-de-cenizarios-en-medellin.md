@@ -1,0 +1,5 @@
+En Medellín, los cenizarios se destacan por su diseño elegante y discreto, adaptado a las preferencias culturales de la región. Ubicados en el templo de las cenizas, una obra arquitectónica que resguarda con dignidad las cenizas que en él reposan.
+
+![venta de cenizarios en medellin](https://instagram.fclo9-1.fna.fbcdn.net/v/t51.29350-15/444790478_1652291368847266_411992089797106853_n.heic?stp=dst-jpg_e35_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xMDgweDEwODAuc2RyLmYyOTM1MC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=instagram.fclo9-1.fna.fbcdn.net&_nc_cat=110&_nc_ohc=lUH1szXWbOYQ7kNvgERfFHM&_nc_gid=3652815026144db881a2fceeb34c3bf7&edm=APoiHPcBAAAA&ccb=7-5&ig_cache_key=MzM2OTUxMDUxOTM3NDYxMDcxMA%3D%3D.3-ccb7-5&oh=00_AYDqyZwwpsE6gSKpAP0JoFMgfL31jiJHF84pKDwQAGBhcw&oe=678722F9&_nc_sid=22de04)
+
+Visita: [Campos de Paz](https://camposdepaz.com.co/cenizarios/en-medellin/)
