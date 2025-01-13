@@ -1,0 +1,5 @@
+Esto puede ocurrir debido a la debilidad de los músculos y tejidos que sostienen la vejiga en su lugar. Imagine la vejiga como un globo sujeto por cuerdas; cuando esas cuerdas se debilitan, la vejiga puede descender.
+
+![vejiga caida](https://instagram.fclo9-1.fna.fbcdn.net/v/t39.30808-6/380886396_1170915547159561_4141749657331204123_n.jpg?stp=dst-jpg_e35_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xMDgweDEwODAuc2RyLmYzMDgwOC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=instagram.fclo9-1.fna.fbcdn.net&_nc_cat=101&_nc_ohc=5e2IZTLqS9UQ7kNvgGfStNB&_nc_gid=8e641be6dc6640b3868f77113a06b006&edm=APoiHPcAAAAA&ccb=7-5&ig_cache_key=MzIwMTA4OTQxOTE3NjAxNDQ5Ng%3D%3D.3-ccb7-5&oh=00_AYC98SmrLC9WSQYjnrun82yUgzCnEz5B3dXcg80hZQ183g&oe=678AF6C3&_nc_sid=22de04)
+
+Visita: [Urology Cure](https://urologycure.com/vejiga/sintomas-de-vejiga-caida/)
