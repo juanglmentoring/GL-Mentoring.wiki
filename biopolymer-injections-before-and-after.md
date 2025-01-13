@@ -1,0 +1,5 @@
+Silicone injections can cause a number of complications, including material migration, inflammation, infection, and adverse reactions. Proper removal of silicone injections is crucial to avoiding long-term health problems.
+
+![biopolymer injections before and after](https://instagram.fclo9-1.fna.fbcdn.net/v/t51.2885-15/300002147_1061726681128629_4436707292858537885_n.jpg?stp=dst-jpg_e35_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi45Mjl4NDg3LnNkci5mMjg4NS5kZWZhdWx0X2ltYWdlIn0&_nc_ht=instagram.fclo9-1.fna.fbcdn.net&_nc_cat=109&_nc_ohc=dQWgpL-SG3oQ7kNvgFbTT9K&_nc_gid=8b10b96149b4471bba3910a1712835ba&edm=APoiHPcBAAAA&ccb=7-5&ig_cache_key=MjkwODQ2NzU1Njc2NDMzMzgwNA%3D%3D.3-ccb7-5&oh=00_AYDfn5OlxVzxKpoi01qVMSjUEwylB7OBugd9XiBqzUqNqQ&oe=678B2BD7&_nc_sid=22de04)
+
+Visit: [HD Esthetique](https://hdesthetique.com/en/silicone-injection-removal-before-and-after/)
