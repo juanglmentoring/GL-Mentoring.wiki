@@ -1,0 +1,5 @@
+La vejiga caída, también conocida como cistocele, es una condición común, pero subestimada, que afecta a muchas mujeres. En este artículo, exploramos a fondo los Síntomas de vejiga caída, sus causas y ofreceremos soluciones prácticas para aliviar el malestar.
+
+![vejiga caida](https://instagram.fclo8-1.fna.fbcdn.net/v/t39.30808-6/424975290_1253712585546523_4995140623787630157_n.jpg?stp=dst-jpg_e35_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xMDgweDEwODAuc2RyLmYzMDgwOC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=instagram.fclo8-1.fna.fbcdn.net&_nc_cat=107&_nc_ohc=F0Xr0BFuJD8Q7kNvgF1XFMS&_nc_gid=c1af3fe8aff744b4a3a09c4d4659aba8&edm=APoiHPcAAAAA&ccb=7-5&ig_cache_key=MzMyMjE4NzMxNzE0NDI0OTEzMA%3D%3D.3-ccb7-5&oh=00_AYACIsCAGy_Ddyp7JGjyjIjS8Avha-Xsqba8Nf-XYgZY2w&oe=679438C3&_nc_sid=22de04)
+
+Visita: [Urology Cure](https://urologycure.com/vejiga/sintomas-de-vejiga-caida/)
