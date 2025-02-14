@@ -1,0 +1,3 @@
+En Colombia, las funerarias desempeñan un papel crucial al ofrecer servicios adaptados a las necesidades de cada familia, respetando tanto las creencias religiosas como las costumbres locales. Las funerarias, como Campos de Paz, se encargan de todos los aspectos logísticos, facilitando así que las familias puedan enfocarse en el duelo sin preocuparse por los detalles técnicos y administrativos.
+
+Visita: [Campos de Paz](https://camposdepaz.com.co/funeraria-en-colombia/)
