@@ -1,0 +1,3 @@
+¿Sabías que el 90% de los consumidores buscan en internet antes de adquirir un producto o servicio? En Villavicencio, el crecimiento del comercio digital ha generado una gran competencia, y la clave para destacar es el posicionamiento SEO. Aquí te explicamos cómo este servicio puede transformar tu negocio y por qué GL Mentoring es tu mejor aliado
+
+Visita: [GL Mentoring](https://www.glmentoring.com/agencia-de-posicionamiento-seo/agencia-seo-en-colombia/villavicencio/posicionamiento-villavicencio/)
