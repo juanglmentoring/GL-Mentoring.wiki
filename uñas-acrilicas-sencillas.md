@@ -1,0 +1,3 @@
+Las Uñas Acrilicas Sencillas han ganado popularidad por su elegancia y versatilidad. Si buscas un estilo sofisticado sin demasiadas decoraciones, este tipo de uñas es ideal para cualquier ocasión. En este artículo, te contamos qué son, por qué se usan y te damos ideas para que luzcas unas uñas perfectas.
+
+Visita: [Maria's](https://www.marias.com.co/unas-acrilicas/tipos-de-unas-acrilicas/sencillas/)
