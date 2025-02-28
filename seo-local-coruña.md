@@ -1,0 +1,3 @@
+El Posicionamiento SEO Coruña​ es una estrategia que optimiza tu página web para aparecer en los primeros resultados de los motores de búsqueda como Google. Su propósito principal es aumentar la visibilidad de tu negocio, atrayendo clientes que buscan servicios o productos específicos.
+
+Visita: [GL Mentoring](https://www.glmentoring.com/agencia-de-posicionamiento-seo/agencia-seo-en-espana/coruna/posicionamiento-coruna/)
