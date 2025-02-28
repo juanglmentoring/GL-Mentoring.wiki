@@ -1,0 +1,3 @@
+El media buying es una estrategia clave en la publicidad digital que permite a las empresas adquirir espacios publicitarios en medios online y offline de manera eficiente. A través de una compra inteligente de medios, las marcas pueden maximizar su alcance, optimizar su presupuesto y obtener un mejor retorno de inversión en sus campañas publicitarias.
+
+Visita: [GL Mentoring](https://www.glmentoring.com/agencia-media-buying/)
