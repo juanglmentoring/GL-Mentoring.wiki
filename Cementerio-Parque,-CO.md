@@ -1,0 +1,3 @@
+Un [Cementerio Parque](https://camposdepaz.com.co/servicios/cementerio/cementerio-parque/) es un espacio diseñado para el descanso eterno, integrando la naturaleza con la solemnidad. A diferencia de los cementerios tradicionales, estos lugares están libres de lápidas visibles y se caracterizan por áreas verdes que ofrecen tranquilidad y armonía.
+
+Las [salas de velación](https://camposdepaz.com.co/) son espacios especialmente acondicionados para que familiares y amigos puedan despedirse de su ser querido antes de su inhumación o cremación. Estas salas proporcionan un ambiente de respeto, recogimiento y apoyo emocional en un momento tan significativo.
