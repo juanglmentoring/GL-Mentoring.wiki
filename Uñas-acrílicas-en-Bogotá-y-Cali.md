@@ -1,0 +1,3 @@
+Nos encargamos de hacer un servicio de uñas acrílicas en toda [Bogota](https://www.marias.com.co/unas-acrilicas/bogota/), Fontibon, Chapinero, Bosa, Usaquén, Tunjuelito y en la mayoría de las localidades de la Capital.
+
+Uñas Acrilicas en [Cali](https://www.marias.com.co/unas-acrilicas/cali/). Exploramos consejos prácticos para la hidratación y el cuidado constante, garantizando que tus uñas en acrilico en la cuidad Cali permanezcan radiantes y saludables.
