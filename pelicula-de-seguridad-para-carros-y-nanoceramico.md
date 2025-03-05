@@ -1,0 +1,3 @@
+Este tipo de [Película ](https://polarizadosboutique.com.co/producto/polarizado-nanoceramico-y-pelicula-de-seguridad-hd-referencia-unix/) actúa como una capa adicional en la ventana. Cuando se aplica correctamente, puede evitar que la ventana se rompa en pedazos afilados en caso de impacto. Esto puede ser crucial en situaciones de emergencia, como intentos de robo o desastres naturales.
+
+Reducen la cantidad de calor que ingresa al interior del [vehículo](https://polarizadosboutique.com.co/producto/polarizado-nonoceramico-hibrido-referencia-alcony/), lo que ayuda a mantener una temperatura agradable en el interior (IRR) del 50% al 75%
