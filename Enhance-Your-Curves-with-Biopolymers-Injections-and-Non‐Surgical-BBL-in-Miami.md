@@ -1,0 +1,3 @@
+Our mission is the restoration of your health, comfort and beauty using safe techniques only. If your health or appearance has been damaged by [biopolymer injections](https://hdesthetique.com/en/foreign-body-removal/), we encourage you to contact us today to schedule a consultation with Dr. Antún.
+
+For those that are looking for Miami Sculptra [BBL](https://hdesthetique.com/en/sculptra-miami/) injections, then you’re going to want to also commit to around three injections and the associated costs that come with it.
