@@ -1,0 +1,3 @@
+Most of the [villas ](https://lanzaroteagents.com/villas-for-sale-in-lanzarote/)for sale in Lanzarote are in locations close to the beaches and therefore have sea views. Some of them are designed with panoramic views that give them a great value, in addition to the views of the mountains and other beautiful areas of the island.
+
+Yes, Playa Blanca is generally considered a safe area to invest in [property](https://lanzaroteagents.com/properties-for-sale-in-playa-blanca/). However, as with any investment, it is important to do proper research and work with real estate professionals
