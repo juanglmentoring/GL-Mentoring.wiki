@@ -1,0 +1,3 @@
+Somos la [Funeraria](https://camposdepaz.com.co/) Campos de Paz y desde hace 55 años ofrecemos todos los servicios necesarios para la despedida de los seres queridos, contando con todo el recurso a nivel físico, tecnológico y humano, con la debida trascendencia que siempre ha merecido la vida, dando respaldo así a todas las fortalezas de la institución.
+
+Elegir un **[Cementerio](https://camposdepaz.com.co/servicios/cementerio/cementerio-parque/)** como el de Campos de Paz es optar por un lugar de serenidad, belleza natural y respeto eterno. Nuestros servicios están diseñados para garantizar la paz tanto para tus seres queridos como para sus familiares.
