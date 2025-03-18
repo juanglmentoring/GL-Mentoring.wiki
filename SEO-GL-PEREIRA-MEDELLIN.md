@@ -1,0 +1,3 @@
+El posicionamiento [SEO en Pereira](https://www.glmentoring.com/agencia-de-posicionamiento-seo/agencia-seo-en-colombia/dosquebradas-pereira/posicionamiento-pereira/) es esencial para cualquier empresa que busque crecer en el mercado digital de la ciudad y la región, siendo esta la capital de todo el eje Cafetero.
+
+El posicionamiento **[SEO en Medellín](https://www.glmentoring.com/agencia-de-posicionamiento-seo/agencia-seo-en-colombia/medellin/)** es esencial para destacar en un mercado competitivo. GL Mentoring, te ayuda a optimizar tu página web y alcanzar los primeros lugares. ¡Transforma tus visitas en clientes!
