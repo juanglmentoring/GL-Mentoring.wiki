@@ -1,0 +1,3 @@
+Los **[diseños de uñas populares](https://www.marias.com.co/unas/decorados-de-moda-para-unas/)** están en constante evolución, y en Maria’s nos aseguramos de estar al día con las últimas tendencias. Entre los estilos más demandados se encuentran las uñas con efecto espejo, baby boomer, marmoleadas y ombré.
+
+Cada una de las **[partes de las uñas](<https://www.marias.com.co/unas/anatomia-de-la-una/)** y sus funciones está diseñada para proteger los dedos y facilitar el agarre. Conocelas con Maria's.
