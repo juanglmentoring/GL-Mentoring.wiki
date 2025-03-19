@@ -1,0 +1,5 @@
+El **[PPF para motos](https://polarizadosboutique.com.co/ppf/para-motos/)** es una excelente inversión para proteger la pintura y mantener la estética de tu motocicleta. Gracias a su resistencia, transparencia y tecnología de autorregeneración, es la mejor opción para evitar daños por rayones y factores ambientales. Si buscas la mejor instalación en Colombia, Autofilm Polarizados Boutique te ofrece calidad, experiencia y resultados garantizados.
+
+¿Listo para proteger tu moto con el mejor PPF para motos? ¡Contáctanos en Autofilm Polarizados Boutique y dale a tu motocicleta la protección que se merece!
+
+En una ciudad como [Bogotá](https://polarizadosboutique.com.co/ppf/bogota/), donde el tráfico, la contaminación y el clima pueden afectar la pintura de tu auto, contar con un PPF (Paint Protection Film) es una excelente inversión. En Autofilm Polarizados Boutique, ofrecemos la mejor protección con instalación certificada y materiales de alta calidad.
