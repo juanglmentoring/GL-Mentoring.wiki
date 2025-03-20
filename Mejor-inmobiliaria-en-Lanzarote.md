@@ -1,0 +1,3 @@
+This is by far the best luxury villa for sale in **[Playa Blanca](https://lanzaroteagents.com/properties-for-sale-in-playa-blanca/)**, a contemporary 5 bedroom independent house situated on the slopes of Montaña Roja, the most prestigious residential area of Playa Blanca, overlooking the whole town, the Femes mountains and the Sea.
+
+Disponemos de todo tipo de propiedades, apartamentos y bungalows a precios económicos y asequibles en las mejores ubicaciones de Canarias, como Playa Blanca, **[Lanzarote](https://lanzaroteagents.com/es/)**; Puerto del Carmen, Lanzarote; Playa Honda, Lanzarote, entre otros.
