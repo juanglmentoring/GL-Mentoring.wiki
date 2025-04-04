@@ -1,0 +1,1 @@
+El SEO no solo beneficia a los residentes de [Coruña](https://www.glmentoring.com/agencia-de-posicionamiento-seo/agencia-seo-en-espana/coruna/posicionamiento-coruna/), sino también a los turistas que buscan experiencias únicas. Si tu negocio es visible online, tienes más probabilidades de atraer a ambos públicos en tu mercado local.
