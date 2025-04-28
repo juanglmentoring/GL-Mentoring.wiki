@@ -1,0 +1,3 @@
+En **[Urology Cure](https://urologycure.com/clinica-de-urologia-cerca-de-mi/)** somos expertos en Urología, estamos comprometidos en brindar soluciones efectivas y personalizadas para tus preocupaciones de salud. Nuestro equipo de renombrados urólogos están dedicados a utilizar las técnicas más avanzadas para garantizar que recibas la atención de alta calidad que mereces.
+
+Unlike semi rigid penile implants, the **[titan penile implant](https://urologycure.com/titan-penile-implant-miami/)** is an inflatable prosthetic that looks and feels more natural. Inflation technology allows patients to achieve an erection with just a few pumps. When the erection is no longer needed, patients can easily deflate the prosthetic returning the penis to a natural flaccid position.
