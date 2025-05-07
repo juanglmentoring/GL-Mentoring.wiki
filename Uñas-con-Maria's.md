@@ -1,0 +1,3 @@
+Las **[Uñas Semipermanentes](https://www.marias.com.co/unas-semipermanentes/)** están de moda. Por eso queremos enseñarte nuestro servicio, los diseños y todo lo que necesitas saber sobre el estilo de uñas de moda.
+
+Esta es una de las mejores épocas para tener unas **[uñas decoradas de moda](https://www.marias.com.co/unas/decorados-de-moda-para-unas/)**. La idea es darle más alegría a las uñas y llevarlas a otro nivel.
