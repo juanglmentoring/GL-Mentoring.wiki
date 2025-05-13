@@ -1,0 +1,3 @@
+Las **[paginas web en Pereira](https://www.glmentoring.com/paginas-web-en-pereira/)** te permiten implementar estrategias de marketing digital de manera efectiva. GL Mentoring es una empresa líder en Pereira que se especializa en el desarrollo y optimización de páginas web. Con años de experiencia, nuestro equipo de expertos está dedicado a ayudarte a alcanzar tus objetivos en línea.
+
+Una **[Landing Page en Pereira](https://www.glmentoring.com/paginas-web-en-pereira/landing-page/)** (o página de aterrizaje) es una página web creada con un objetivo muy específico: convertir. Ya sea conseguir clientes potenciales, agendar citas o vender un producto, cada elemento en esta página está diseñado para lograr esa única meta.
