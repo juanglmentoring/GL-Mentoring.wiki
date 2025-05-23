@@ -1,0 +1,3 @@
+En Campos de Paz contamos con un **[Cementerio parque](https://camposdepaz.com.co/servicios/cementerio/cementerio-parque/)** en Medellín que ofrece un entorno natural, sereno y respetuoso para rendir homenaje a quienes han partido. Nuestro cementerio tipo parque se caracteriza por su diseño armonioso, amplias zonas verdes y espacios de recogimiento ideales para visitas familiares.
+
+Las **[Salas de Velación](https://camposdepaz.com.co/servicios-funerarios/velacion/salas-de-velacion/)** de Campos de Paz están diseñadas para brindar un ambiente íntimo, respetuoso y acogedor durante la despedida de un ser querido. Contamos con espacios amplios, confortables y climatizados, pensados para acompañar a las familias en momentos difíciles.
