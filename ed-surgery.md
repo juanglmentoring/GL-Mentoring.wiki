@@ -1,0 +1,3 @@
+**[Erectile dysfunction](https://urologycure.com/erectile-dysfunction-treatments-miami/)** is a common condition in men where it becomes difficult to obtain and sustain an erection due to decreased blood flow to the penis. While occasional erection difficulty is normal, erectile dysfunction is defined by the repetitive inability to get an erection that is hard enough for sex.
+
+Los **[urólogos cerca de mi](https://urologycure.com/urologo/urologos-hispanos-cerca-de-mi/)** en Miami comprenden la importancia de la sensibilidad cultural en la atención médica. Esto crea un ambiente de confianza para los pacientes.
