@@ -1,0 +1,3 @@
+Campos de Paz es el **[Cementerio parque](https://camposdepaz.com.co/servicios/cementerio/cementerio-parque/)** en Medellín que brinda un entorno natural, sereno y lleno de respeto para honrar la memoria de quienes ya partieron. Nuestro cementerio parque ha sido diseñado para ofrecer paz, armonía y conexión con la naturaleza, convirtiéndose en un lugar de encuentro espiritual y reflexión para las familias antioqueñas.
+
+Las **[Lapidas](https://camposdepaz.com.co/lapidas/)** permiten identificar la tumba de un ser querido y mantener un registro de la historia familiar para futuras generaciones.
