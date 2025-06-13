@@ -1,0 +1,3 @@
+Los **[regalos de condolencias](https://camposdepaz.com.co/servicios-funerarios/regalos-de-condolencias/)** son una forma tangible de expresar tu simpatía y apoyo. Estos regalos pueden proporcionar un sentido de alivio y confort a quienes están pasando por un duelo.
+
+El **[Obituario](https://camposdepaz.com.co/servicios-funerarios/obituario/)** es una pieza literaria que honra la vida de aquellos que han fallecido. Su propósito es rendir homenaje a las personas, destacando sus logros y el impacto que tuvieron en su comunidad.
