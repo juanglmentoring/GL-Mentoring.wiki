@@ -1,0 +1,7 @@
+Si estás buscando una oportunidad para crecer profesionalmente en el mundo de la belleza, en Maria’s Academy te ofrecemos los mejores **[cursos de uñas en bogota](https://www.marias.com.co/nuestros-cursos/cursos-de-unas-en-bogota/)**. Nuestro programa está diseñado para principiantes y profesionales que desean perfeccionar sus técnicas en manicure, pedicure, uñas acrílicas, semipermanentes y decoración de uñas.
+
+Contamos con instructoras altamente capacitadas, materiales de alta calidad y una metodología práctica que garantiza un aprendizaje efectivo desde el primer día. Además, al finalizar el curso recibirás un certificado que avala tus conocimientos, ideal para emprender tu propio negocio o trabajar en salones reconocidos de la ciudad.
+
+Ubicados en una zona estratégica de Bogotá, nuestros horarios son flexibles y accesibles para que puedas estudiar sin descuidar tus actividades diarias. En Maria’s Academy no solo aprenderás técnicas actualizadas, sino que también desarrollarás habilidades para destacar en el competitivo mundo de la belleza.
+
+No esperes más para cumplir tu sueño. ¡Inscríbete hoy en nuestros cursos de uñas en Bogotá y transforma tu pasión en una carrera exitosa con el respaldo y la experiencia de Maria’s Academy!
