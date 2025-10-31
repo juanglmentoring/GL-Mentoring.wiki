@@ -1,2 +1,2 @@
-Cuando se trata de mantener tu vehículo en perfectas condiciones, [[text](url](https://www.ecolanz.com/servicios/automocion/espana/lanzarote/arrecife/))
-con Ecolanz es la elección ideal. https://share.google/9Rd5ciyJaxlfBL4Jf 
+Cuando se trata de mantener tu vehículo en perfectas condiciones, el [text](https://www.ecolanz.com/servicios/automocion/espana/lanzarote/arrecife/
+)con Ecolanz es la elección ideal. Nuestro servicio no solo devuelve el brillo y la [text](https://share.google/KdCY2VfhxY4YmYSsF), sino que también protege su pintura y tapicería con técnicas de última generación. En promedio, la limpieza de un coche puede durar entre 45 minutos y 2 horas, dependiendo del tipo de lavado que elijas y del nivel de detalle requerido.
