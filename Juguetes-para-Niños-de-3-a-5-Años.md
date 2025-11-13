@@ -1,0 +1,2 @@
+En Mundo Mágico, entendemos que entre los 3 y 5 años los niños viven una etapa llena de imaginación, energía y aprendizaje. Por eso, nuestra colección de juguetes para niños de 3 a 5 años está pensada para estimular su creatividad, motricidad fina y desarrollo cognitivo de forma segura y divertida.
+https://mundomagico.com.co/collections/juguetes-para-ninos-de-3-a-5-anos
