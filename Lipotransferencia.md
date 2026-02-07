@@ -1,0 +1,1 @@
+¿Te imaginas eliminar esa grasa localizada que no cede con ejercicio y utilizarla para dar volumen natural a tus glúteos o rostro? La [Lipotransferencia ](https://drandresmojica.co/lipotransferencia/)se ha consolidado como el procedimiento “dos en uno” favorito en Medellín, permitiendo una remodelación corporal armoniosa y sin rellenos sintéticos.
