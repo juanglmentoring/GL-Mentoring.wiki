@@ -1,0 +1,1 @@
+No todos los [pantalones tacticos](https://www.almacenbaraya.com/ropa-y-calzado/pantalones-tacticos/hombre/) Hombre​ son iguales. Selecciona la categoría que mejor se adapte a tu misión, profesión o aventura al aire libre.
