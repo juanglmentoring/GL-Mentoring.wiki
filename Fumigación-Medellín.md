@@ -1,0 +1,1 @@
+Con nuestro servicio de [Fumigación Medellin](https://www.fumigacion.com.co/) logramos eliminar cucarachas, chiripas, roedores, comején y chinches en hogares y empresas. Aplicamos productos ecológicos sin olores invasivos, con técnicos avalados por la Seccional de Salud.
