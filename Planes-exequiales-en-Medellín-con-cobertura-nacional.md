@@ -1,0 +1,5 @@
+Protege hoy a tu familia con **[Planes Exequiales](https://camposdepaz.com.co/servicios-funerarios/planes-exequiales/medellin/)** desde $4.500 por persona. Más de 50 años acompañando a las familias antioqueñas, con atención 24 horas, parque cementerio propio y salas de velación en Medellín.
+
+Somos una organización de la Arquidiócesis de Medellín con parque cementerio propio, salas de velación y un equipo que acompaña a cada familia con calidez, de principio a fin.
+
+Atendemos en Medellín y su área metropolitana, y si el fallecimiento ocurre en otra ciudad, el plan cubre el servicio y el traslado terrestre hasta 150 km. También estamos en [Bogotá](https://camposdepaz.com.co/funeraria-en-colombia/en-bogota/), [Cali](https://camposdepaz.com.co/funeraria-en-colombia/en-cali/) y [Santa Marta](https://camposdepaz.com.co/funeraria-en-colombia/en-santa-marta/).
